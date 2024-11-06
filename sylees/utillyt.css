@@ -1,4 +1,44 @@
+.py-base{
+  padding-block: var(--py-base) ;
+}
+
+.py-lg{
+  padding-block: var(--py-lg) ;
+}
+
+.py-xl{
+  padding-block: var(--py-xl) ;
+}
+
+.py-xl{
+  padding-block: var(--py-xl) ;
+}
+
+.px-lg{
+  padding-inline: var(--px-lg) ;
+}
+
 .container{
   --max-width: 375px;
-  width: min(var(--max-width));
+  width: min(var(--max-width),100% - var(--px-lg) * 2);
+  margin-inline: auto;
+  border: solid violet;
+}
+
+.desktop-only {
+  /*no lugar que essa classe for aplicada o item sumirá por conta do display none 
+  nesse caso aplicaremos ela no inicio da página */
+  display: none;
+}
+
+@media (width >= 80em){
+  .container {
+    --max-width: 80rem;
+
+  }
+
+  .desktop-only{
+    /*já aplicanddo ela aqui fazemos ao contrário deixamos o display no inisial dele denovo fazendo ele aparecer só no desktop*/
+    display: initial;
+  }
 }

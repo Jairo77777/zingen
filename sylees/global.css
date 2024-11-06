@@ -17,7 +17,7 @@
   --bg-color:#09090B;
   --surface-color:#18181B;
   --stroke-color:#27272A;
-  --text-color-primay:#F4F4F5;
+  --text-color-primary:#F4F4F5;
   --teext--color-secondary:#A1A1AA;
   --brand-color-primary:#F7B733;
   --brand-color-secondary:#FC4A1A;
@@ -36,6 +36,8 @@
   --py-basee: 1rem;
   --py-lg: 1.5rem;
   --py-xl: 3rem;
+
+  --px-lg:1.5rem;
 }
 
 html{
@@ -77,5 +79,11 @@ Ele fala se a largura for maior ou igual a 8em então voce vai mudar o tamanho d
     --fs-xl: 3rem;
     --fs-2xl: 4rem;
     /* dessa forma temos uma fonte pequena(375px)par auma tela pequena e uma fonte grande para uma tela grande maior ou igual a (1280px) */
+
+    --py-basee: 1.5rem;
+    --py-lg: 2.5rem;
+    --py-xl: 5rem;
+
+    --px-lg: 2rem;
   }
 }
