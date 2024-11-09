@@ -31,6 +31,20 @@
   display: none;
 }
 
+.even-columns{
+  display: grid;
+  gap: 1rem;
+}
+.flex{
+  display: flex;
+}
+.grid{
+  display: grid;
+}
+.gap-1{
+  gap: 1rem;
+}
+
 @media (width >= 80em){
   .container {
     --max-width: 80rem;
@@ -40,5 +54,10 @@
   .desktop-only{
     /*já aplicanddo ela aqui fazemos ao contrário deixamos o display no inisial dele denovo fazendo ele aparecer só no desktop*/
     display: initial;
+  }
+
+  .even-columns{
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
   }
 }
