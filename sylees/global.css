@@ -82,6 +82,12 @@ a:hover{
 ul[role="list"] {
   list-style: none;
 }
+
+img {
+ max-width: 100%;   
+ display: inline-block;
+}
+
 @media (width >= 8em) /*O em sempre vai ta buscando a font size pai e a font size pai do media é sempre o root.
 Ele fala se a largura for maior ou igual a 8em então voce vai mudar o tamanho das fontes mesmo que a pessoa mude no navegador 80em sempre vai ser 80em*/{
   :root{
