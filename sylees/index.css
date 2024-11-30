@@ -9,4 +9,5 @@
 @import url(about.css);
 @import url(cards.css);
 @import url(features.css) (width >= 80rem); /*Só vai inporta esse cara quandoa largura da minha tela for maior ou igual a 80rem*/
-@import url(download.css)
+@import url(download.css);
+@import url(footer.css)
